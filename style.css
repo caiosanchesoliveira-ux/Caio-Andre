@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: pink;
+    background: linear-gradient(to left, pink, violet);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.landing-all{
+    background-color: greenyellow;
+    width: 900px;
+    height: 500px;
+    display: flex;
+    border-radius: 25px;
+    box-shadow: 15px 15px 20px black;
+    background: linear-gradient(to left, greenyellow, green);
+}
+
+.esquerda{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    
+    
+}
+
+.direita{
+    width: 60%;
+    overflow: hidden;
+    display: flex;
+    justify-content: right;
+    
+}
+
+.direita{
+    filter: drop-shadow(-15px 15px 20px black);
+}
+
+.esquerda h2{
+    font-size: 25px;
+}
+
+.h2{
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.texto{
+    margin-bottom: 30px;
+    font-size: 20px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.informação{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    
+}
+
+.informação input{
+    padding: 5px;
+}
+
+.informação button{
+    padding: 5px;
+    background-color: rgb(53, 3, 255);
+    color: beige;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.informação button:hover{
+    background-color: darkgreen;
+    font-size: 15px;
+
+}
